@@ -25,9 +25,12 @@ Please, use ***exactly one*** whitespace (" ") as separator between labels and v
 
 ## How to run
 
-First, make sure that you have correctly set up a source and an initial database. In order to obtain a target database starting from a dump file of the NPD database, one can use the following command:
+### 1: Create the source and the target databases
+
+First, make sure that you have correctly set up a source and an initial database. In order to obtain a source/target database starting from a dump file of the NPD database, one can use the following commands:
 
 ~~~~~~~~~~~~~
+mysql --user="username" --host="address" --password="password" npdSource < npd-data-dump.sql
 mysql --user="username" --host="address" --password="password" npdTarget < npd-data-dump.sql
 ~~~~~~~~~~~~~
 
