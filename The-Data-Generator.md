@@ -22,3 +22,12 @@ pumperType DB                        # At the moment, DB is the only value avail
 ~~~~~~~~~
 
 Please, use ***exactly one*** whitespace (" ") as separator between labels and values. 
+
+## How to run
+
+First, make sure that you have correctly set up a source and an initial database. In order to obtain a target database starting from a dump file of the NPD database, one can use the following command:
+
+~~~~~~~~~~~~~
+mysql --user="username" --host="address" --password="password" npdTarget < npd-data-dump.sql
+~~~~~~~~~~~~~
+
