@@ -25,13 +25,24 @@ Please, use ***exactly one*** whitespace (" ") as separator between labels and v
 
 ## How to run
 
+After setting up the configuration file, you need to follow the following steps.
+
 ### 1: Create the source and the target databases
 
 First, make sure that you have correctly set up a source and an initial database. In order to obtain a source/target database starting from a dump file of the NPD database, one can use the following commands:
 
 ~~~~~~~~~~~~~
-mysql --user="username" --host="address" --password="password" npdSource < npd-data-dump.sql
-mysql --user="username" --host="address" --password="password" npdTarget < npd-data-dump.sql
+$ mysql --user="username" --host="address" --password="password" npdSource < npd-data-dump.sql
+$ mysql --user="username" --host="address" --password="password" npdTarget < npd-data-dump.sql
 ~~~~~~~~~~~~~
 
 Please observe that, before running the aforementioned commands, both the ***npdSource*** and the ***npdTarget*** databases need to be created through a mysql create. 
+
+### 2: Run the Generator
+The command for running the generator is the following:
+
+~~~~~
+$ java -jar Generator.jar -f size
+~~~~~
+
+where ***size*** is a float representing the _desired increment_ for the *target* database. The _desired increment_ specifies [TODO]
