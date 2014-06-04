@@ -45,4 +45,4 @@ The command for running the generator is the following:
 $ java -jar Generator.jar -f size
 ~~~~~
 
-where ***size*** is a float representing the _desired increment_ for the *target* database. The _desired increment_ specifies [TODO]
+where ***size*** is a float representing the _desired increment_ for the *target* database. The desired increment is used to calculate the number of rows that need to be generated for each table in the database. For example, if a table has _n_ rows, and the desired increment is _2_, then that table in the target database will be incremented with _n *2_ rows.
