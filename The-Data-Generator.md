@@ -10,10 +10,10 @@ The following piece of code reports a template of configuration file (_configura
 
 ~~~~~~~~~
 JdbcConnector jdbc:mysql             # The only connector supported, at the moment
-DbUrlOriginal addr:port/sourceDbName # The name of the source database
+DbUrlOriginal addr:port/sourceDbName # The address, port, and name of the source database
 DbUsernameOriginal userSrc           # The username for the access to the source database
 DbPasswordOriginal pwdSrc            # The password for the access to the source database
-DbUrlToPump addr:port/targetDbName   # The name of the target database
+DbUrlToPump addr:port/targetDbName   # The address, port, and name of the target database
 DbUsernameToPump userTgt             # The username for the access to the target database
 DbPasswordToPump pwdTgt              # The password for the access to the target database
 randomGen false                      # If true, then the generator will behave as a pure random generator
