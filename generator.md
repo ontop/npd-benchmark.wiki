@@ -1,0 +1,23 @@
+# The Data Generator
+
+The data generator creates synthetic tuples starting from an initial **source** database. The data produced by the generator will be added to a **target** copy of the initial database. Both source and target need to be specified as input of the generator, and they need to be **different** databases with **equal content** (i.e., same schema and same data).
+
+The generator is, at the moment, _mysql_ specific. Moreover, the current version does not support all _mysql_ datatypes, yet. For a list of the supported datatypes please refer to [Supported Datatypes](datatypes).
+
+## The configuration file
+
+The following piece of code reports a template of configuration file (_configuration.conf_)
+
+~~~~~~~~~
+JdbcConnector jdbc:mysql             # The only connector supported, at the moment
+DbUrlOriginal addr:port/sourceDbName # The name of the source database
+DbUsernameOriginal userSrc           # The username for the access to the source database
+DbPasswordOriginal pwdSrc            # The password for the access to the source database
+DbUrlToPump addr:port/targetDbName   # The name of the target database
+DbUsernameToPump userTgt             # The username for the access to the target database
+DbPasswordToPump pwdTgt              # The password for the access to the target database
+randomGen false                      # If true, then the generator will behave as a pure random generator
+obdaFile resources/npd-v2-ql_a.obda  # The location of the mapping file. 
+pumperType DB                        # At the moment, DB is the only value available for this option
+~~~~~~~~~
+
