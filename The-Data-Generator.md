@@ -34,4 +34,4 @@ mysql --user="username" --host="address" --password="password" npdSource < npd-d
 mysql --user="username" --host="address" --password="password" npdTarget < npd-data-dump.sql
 ~~~~~~~~~~~~~
 
-Please observe that, before running the aforementioned commands, both the ***npdSource*** and ***npdTarget*** databases need to be created through a mysql create. 
+Please observe that, before running the aforementioned commands, both the ***npdSource*** and the ***npdTarget*** databases need to be created through a mysql create. 
