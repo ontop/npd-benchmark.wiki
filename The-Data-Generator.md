@@ -21,3 +21,4 @@ obdaFile resources/npd-v2-ql_a.obda  # The location of the mapping file.
 pumperType DB                        # At the moment, DB is the only value available for this option
 ~~~~~~~~~
 
+Please, use ***exactly one*** whitespace (" ") as separator between labels and values. 
