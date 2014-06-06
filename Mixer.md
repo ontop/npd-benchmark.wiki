@@ -44,3 +44,46 @@ table_3 column_3
 ~~~
 
 The Mixer proceeds as follows: the first occurrence of the placeholder in the query (namely, the occurrence in line "FILTER (?year > $)") will be replaced with a value from column _column_1_ of table _table_1_; the second occurrence of the placeholder in the query will be replaced with a value from column _column_2_ of table _table_2_; the third occurrence of the placeholder in the query will be replaced with a value from column _column_3_ of table _table_3_.
+
+# Test Folders
+Results from each tests will be copied in a test folder placed in 
+
+~~~
+npd-benchmark/mixer
+~~~
+
+Each test folder has a number as name, and it must contain:
+
+1. An owl file
+2. An obda file
+3. A file called "dbName" 
+
+*dbName* must contain a single line with the name of the database specified in the obda file. 
+
+Tests are run through the *tester.sh* script:
+
+~~~
+#!/bin/sh
+
+
+# Specify here the tests that need to be performed as a number in the for cycle.
+#
+#
+#
+
+do_test () {
+    for i in 1 2 3 4 5 6 7 8 # Test with parameters in folders 1 ... 8
+    do
+DBNAME=`cat $i/dbName` # Read the database name
+echo $DBNAME
+java -jar Mixer.jar $DBNAME 10 "$i/npd-v2-ql_a.owl" "$i/npd-v2-ql_a.obda" true > "$i/stdout.txt" # Run the mix 10 times, and put the results in $i/stdout.txt
+# True stands for "Rewriting ON" (Tree-witness Rewriting)
+
+# Put the executiion statistics in the $i folder.
+cp src/main/resources/davide/stats.txt "$i/"
+cp src/main/resources/davide/statsMixer.txt "$i"
+    done
+}
+
+do_test
+~~~
