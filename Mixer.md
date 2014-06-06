@@ -87,3 +87,5 @@ cp src/main/resources/davide/statsMixer.txt "$i"
 
 do_test
 ~~~
+
+Results of each test (files *stats.txt* and *statsMixer.txt*) will be copied in the relative test folder. 
