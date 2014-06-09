@@ -4,9 +4,7 @@ The data generator creates synthetic tuples starting from an initial **source** 
 
 The generator is, at the moment, _mysql_ specific. Moreover, the current version does not support all _mysql_ datatypes, yet. For a list of the supported datatypes please refer to [Supported Datatypes](datatypes).
 
-The generator is released under the Apache License, Version 2.0, and the source code can be found at
-
-https://github.com/ontop/vig
+The generator is released under the Apache License, Version 2.0, and the source code can be found at https://github.com/ontop/vig
 
 ## The configuration file
 
