@@ -40,7 +40,7 @@ $ mysql --user="username" --host="address" --password="password" npdTarget < npd
 
 Please observe that, before running the aforementioned commands, both the ***npdSource*** and the ***npdTarget*** databases need to be created through a mysql create. 
 
-### 2: Run the Generator
+### 2: Execute the JAR
 The command for running the generator is the following:
 
 ~~~~~
