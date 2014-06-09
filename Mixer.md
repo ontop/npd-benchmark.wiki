@@ -43,7 +43,7 @@ table_2 column_2
 table_3 column_3
 ~~~
 
-The Mixer proceeds as follows: the first occurrence of the placeholder in the query (namely, the occurrence in line "FILTER (?year > $)") will be replaced with a value from column _column_1_ of table _table_1_; the second occurrence of the placeholder in the query will be replaced with a value from column _column_2_ of table _table_2_; the third occurrence of the placeholder in the query will be replaced with a value from column _column_3_ of table _table_3_.
+The Mixer proceeds as follows: the first occurrence of the placeholder in the query (namely, the occurrence of $ in line "FILTER (?year > $)") will be replaced with a value from column _column_1_ of table _table_1_; the second occurrence of the placeholder in the query will be replaced with a value from column _column_2_ of table _table_2_; the third occurrence of the placeholder in the query will be replaced with a value from column _column_3_ of table _table_3_.
 
 ## Test Folders
 Results from each tests will be copied in a test folder placed in 
