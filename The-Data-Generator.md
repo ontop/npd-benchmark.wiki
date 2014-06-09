@@ -27,7 +27,7 @@ Please, use ***exactly one*** whitespace (" ") as separator between labels and v
 
 ## How to run
 
-After setting up the configuration file, you need to follow the following steps.
+After setting up the configuration file, the following steps need to be performed.
 
 ### 1: Create the source and the target databases
 
