@@ -2,7 +2,7 @@
 
 The data generator creates synthetic tuples starting from an initial **source** database. The data produced by the generator will be added to a **target** copy of the initial database. Both source and target need to be specified as input of the generator, and they need to be **different** databases with **equal content** (i.e., same schema and same data).
 
-The generator is, at the moment, _mysql_ specific. Moreover, the current version does not support all _mysql_ datatypes, yet. For a list of the supported datatypes please refer to [Supported Datatypes](datatypes).
+The generator is, at the moment, _mysql_ specific. The current version does not support all _mysql_ datatypes. For a list of the supported datatypes please refer to [Supported Datatypes](datatypes).
 
 The generator is released under the Apache License, Version 2.0, and the source code can be found at https://github.com/ontop/vig
 
