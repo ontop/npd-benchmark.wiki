@@ -1,5 +1,7 @@
 # Mixer
 
+**Note: **This is a small tool that we used in our evaluation of the ontop system. Currently, it is strictly ontop-oriented and therefore it is not applicable to other systems. As future work we plan to 1) transform it into a general tool able to run OBDA systems and automatically collect statistics, and 2) release the source code under the Apache Licence Version 2.0. 
+
 It performs the tests on the ONTOP system, and it collect execution statistics. 
 
 ## Setting up the Queries
