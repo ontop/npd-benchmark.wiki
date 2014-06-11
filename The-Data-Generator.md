@@ -40,7 +40,7 @@ $ mysql --user="username" --host="address" --password="password" npdTarget < npd
 
 Please observe that, before running the aforementioned commands, both the ***npdSource*** and the ***npdTarget*** databases need to be created through a mysql create. 
 
-**Note:** The dump for the npd database can be found at [NPD FactPages](http://sws.ifi.uio.no/project/npd-v2/#data). The existence of a broken dump file has been reported. In case of problems, please try our tested [dump]() file.
+**Note:** The dump for the npd database can be found at [NPD FactPages](http://sws.ifi.uio.no/project/npd-v2/#data). The existence of a broken dump file has been reported. In case of problems, please try out this tested version of the [dump](https://github.com/ontop/npd-benchmark/tree/master/resources) file.
 
 ### 2: Execute the JAR
 The command for running the generator is the following:
