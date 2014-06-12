@@ -6,4 +6,7 @@ The NPD benchmark is made of the following components:
 2. Ontology
 3. Mapping file
 4. The [Data Generator](The Data Generator)
-5. (Work in Progress) A [Mixer](Mixer) that runs tests on ONTOP and returns execution statistics
+
+### Additional Tools
+
+*  a [Mixer](Mixer) that runs tests on ONTOP and returns execution statistics.
