@@ -10,3 +10,7 @@ The NPD benchmark is made of the following components:
 ### Additional Tools
 
 *  A [Mixer](Mixer) that runs tests on ONTOP and returns execution statistics.
+
+### Experimental
+
+* [SWRL-NPD](SWRL-NPD) An enriched version of the NPD ontology with SWRL axioms. 
