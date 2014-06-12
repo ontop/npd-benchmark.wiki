@@ -9,4 +9,4 @@ The NPD benchmark is made of the following components:
 
 ### Additional Tools
 
-*  a [Mixer](Mixer) that runs tests on ONTOP and returns execution statistics.
+*  A [Mixer](Mixer) that runs tests on ONTOP and returns execution statistics.
