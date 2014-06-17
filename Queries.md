@@ -1,5 +1,5 @@
 # Queries Statistics
-    query | tot_op | #join | #depth | #tw | max(#subclasses) | # opt |
+    query | #tot_op | #join | #depth | #tw | max(#subclasses) | # opt |
     ------|--------|-------|--------|-----|------------------|-------|
     **q1**|   12   |   4   |   8    |  0  |        0         | 0     |
     **q2**| 14 | 5 | 9 | 0 | 0 | 0 |
