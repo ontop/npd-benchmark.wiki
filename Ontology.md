@@ -5,3 +5,12 @@ The ontology used in the benchmark is a maximal OWL2 QL subset of the original N
 \#classes | \#obj_prop | \#data_prop | \#intensional_axioms | max_depth | avg_siblings
 ----------|-------------|-------------|----------------------|-----------|----
 343 | 142 | 238 | 1451 | 10 | 4.83
+
+### Legenda
+
+* **\#classes**: Number of classes
+* **\#obj_prop**: Number of object properties
+* **\#data_prop**: Number of data properties
+* **\#intensional_axioms**: Number of intensional axioms in the ontology
+* **max_depth**: Maximum length of a chain of **rdfs:subClassOf** in the ontology 
+* **avg_siblings**: Average number of siblings for each class
