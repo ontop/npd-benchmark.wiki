@@ -2,7 +2,7 @@
 
 * Results of the benchmark on -ontop- (single and multi-client)
 * New test environment (Mixer)
-* More readable R2RML mappings
+* More human-readable R2RML mappings
 
 ### Proposed Features for Next Release
 
