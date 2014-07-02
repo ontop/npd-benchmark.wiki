@@ -14,3 +14,7 @@ The NPD benchmark is made of the following components:
 ### Experimental
 
 * [SWRL-NPD](SWRL-NPD) An enriched version of the NPD ontology with SWRL axioms. 
+
+### Development and Future Directions
+
+Check the [Development](Development) page.
