@@ -2,7 +2,7 @@
 
 **Note:** _This is a small tool that we used in our evaluation of the ontop system. Currently, it is strictly ontop-oriented and therefore it is not applicable to other systems. As future work we plan to 1) transform it into a general tool able to run OBDA systems and automatically collect statistics, and 2) release the source code under the Apache Licence Version 2.0._ 
 
-**Note Update**
+**Note Update:**
 _The code for **mixer** has been released under Apache Licence Version 2.0. The released mixer is substantially different from the *mixer.jar* provided in this project, and more powerful as it both allows multi-client tests and provide a general semi-automatic framework for testing other systems different from -ontop-. We warmly invite you to take a look at the [mixerOBDA](https://github.com/ontop/obda-mixer) project. The jar for the old mixer will be kept for some more time in this repository, since the current public version of -ontop- still does not fully support the new mixer (it does not provide rewriting and unfolding time)._
 
 It performs the tests on the ONTOP system, and it collect execution statistics. 
