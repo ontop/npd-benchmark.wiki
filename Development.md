@@ -1,9 +1,3 @@
-### Coming Soon
-
-* Results of the benchmark on -ontop- (single and multi-client)
-* New test environment (Mixer)
-* More human-readable R2RML mappings
-
 ### Proposed Features for Next Release
 
 * New queries
