@@ -40,6 +40,6 @@ The following table reports statistics for each query in the benchmark.
 * **#tw**: Number of tree-witnesses
 * **max(#subcls)**: Maximum number of subclasses (resp., subrole) for a concept (resp., role) in the query
 * **opt**: Number of optionals
-* **Agg**: Aggregates **Y**es or **N**o
-* **Filt**: Filters **Y**es or **N**o
+* **Agg**: Aggregates **Y** es or **N** o
+* **Filt**: Filters **Y** es or **N** o
 * **Mod**: 
