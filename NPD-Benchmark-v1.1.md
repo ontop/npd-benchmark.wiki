@@ -4,10 +4,7 @@ The NPD benchmark(v1.0) is made of the following components:
 2. [Ontology](Ontology)
 3. [Mappings](Mappings) file
 4. The [Data Generator](The Data Generator)
-
-### Additional Tools
-
-*  A [Mixer](Mixer) that runs tests on ONTOP and returns execution statistics.
+5. An extensible automatized testing platform, [Mixer](Mixer), that can be adapted in order to work with any OBDA system providing a Java OWL API
 
 ### Experimental
 
