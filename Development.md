@@ -1,4 +1,4 @@
-### Proposed Features for Next Release
+### Proposed Features for Next Major Release
 
 * New queries
 * Queries with aggregates
