@@ -3,7 +3,7 @@
 This page refers to:
 
 * NPD Benchmark v1.1
-* NPD Benchmark v1.0
+* NPD Benchmark v1.0[NPD Benchmark v1.0](xxx)
 
 
 The NPD benchmark is made of the following components:
