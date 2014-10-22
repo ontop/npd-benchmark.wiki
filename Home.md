@@ -1,5 +1,11 @@
 # The NPD Benchmark Wiki
 
+This page refers to:
+
+* NPD Benchmark v1.1
+* NPD Benchmark v1.0
+
+
 The NPD benchmark is made of the following components:
 
 1. [Queries](Queries)
