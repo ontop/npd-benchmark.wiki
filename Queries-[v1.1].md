@@ -36,9 +36,10 @@ The following table reports statistics for each query in the benchmark.
     **q21**  | 3  | - | 0 | 0| Y| N| N|
 
 ### Legenda
-* **#tot_op**: Total number of SPARQL operators
 * **#join**: Total number of JOIN operators
-* **#depth**: Depth of the SPARQL algebra tree
 * **#tw**: Number of tree-witnesses
-* **max(#subclasses)**: Maximum number of subclasses (resp., subrole) for a concept (resp., role) in the query
+* **max(#subcls)**: Maximum number of subclasses (resp., subrole) for a concept (resp., role) in the query
 * **opt**: Number of optionals
+* **Agg**: Aggregates Yes or No
+* **Filt**: Filters Yes or No
+* **Mod**: 
