@@ -2,9 +2,9 @@
 
 This page refers to:
 
-* [NPD Benchmark v1.1](NPD Benchmark v1.1)
+* [NPD Benchmark v1.1](v1.1/NPD Benchmark)
   * This is the latest release of the benchmark
-* [NPD Benchmark v1.0](NPD Benchmark v1.0)
+* [NPD Benchmark v1.0](v1.0/NPD Benchmark)
   * Previous release of the benchmark
 
 
