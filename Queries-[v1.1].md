@@ -13,7 +13,7 @@ The following table reports statistics for each query in the benchmark.
 ## Queries Statistics
 
     query |  #join  | #tw | max(#subcls) | # opts |  Agg |  Filt. |  Mod. |  
-    ------|--------|-------|--------|-----|------------------|-------|
+    ------|--------|-------|--------|-----|------------------|-------|-----|
     **q1**  | 4  | 0 | 0 | 0 | N | Y | N | 
     **q2**  | 5  | 0 | 0 | 0| N| Y | N| 
     **q3**  | 3  | 0 | 0 | 0| N| Y| Y |
