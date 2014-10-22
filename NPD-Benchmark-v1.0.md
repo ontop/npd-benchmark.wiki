@@ -1,6 +1,6 @@
 The NPD benchmark(v1.0) is made of the following components:
 
-1. [Queries](v1.0/Queries)
+1. [Queries [v1.0]](Queries [v1.0])
 2. [Ontology](Ontology)
 3. [Mappings](Mappings) file
 4. The [Data Generator](The Data Generator)
