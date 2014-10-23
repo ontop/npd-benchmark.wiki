@@ -42,4 +42,4 @@ The following table reports statistics for each query in the benchmark.
 * **opt**: Number of optionals
 * **Agg**: Aggregates **Y** es or **N** o
 * **Filt**: Filters **Y** es or **N** o
-* **Mod**: 
+* **Mod**: Modifiers **Y** es or **N** o
