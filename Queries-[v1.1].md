@@ -1,6 +1,6 @@
 The original NPD SPARQL query set contains __25__ queries obtained by interviewing users
 of the NPD dataset. Starting from the original NPD query set, we devised __21__
-queries having different degrees of complexity. The query set contains all the __14__ queries from the version 1.0 of the benchmark, plus 7 queries with aggregate functions.
+queries having different degrees of complexity. The query set contains all the __14__ queries from the version 1.0 of the benchmark, plus __7__ queries with aggregate functions.
 
 The query set can be itself partitioned into 2 subsets:
 
