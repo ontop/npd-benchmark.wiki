@@ -43,3 +43,35 @@ The following table reports statistics for each query in the benchmark.
 * **Agg**: Aggregates **Y** es or **N** o
 * **Filt**: Filters **Y** es or **N** o
 * **Mod**: Modifiers **Y** es or **N** o
+
+## Classically Optimizable Queries
+
+The queries in this set are **q1,q2,q3,q4,q5,q7,q8**. These queries 
+
+* Do not contain tree witnesses.
+* Do not contain OPTIONAL.
+* Do admit an efficient (that is, a small number of SPJ queries) translation that is logically derivable without resorting to the data stored in the physical source (but by using the database dependencies explicitly specified in the database schema).
+
+### Query q1
+
+For each licence, return 
+
+* The licence name
+* The name of the licensee for the licence
+* The date from which the licence is valid for the licensee
+
+PREFIX npdv: <http://sws.ifi.uio.no/vocab/npd-v2#>
+
+SELECT DISTINCT ?licenceURI ?interest ?date
+WHERE {
+    ?licenceURI a npdv:ProductionLicence .   		
+    [ ] a npdv:ProductionLicenceLicensee ;
+      	npdv:dateLicenseeValidFrom ?date ;
+      	npdv:licenseeInterest ?interest ;
+      	npdv:licenseeForLicence ?licenceURI .   
+   FILTER(?date > "1979-12-31T00:00:00"^^xsd:dateTime)	
+}
+
+## Non-classically Optimizable Queries
+
+This set of queries contains all the queries with tree-witnesses (that is, queries which require the full reasoning in OWL 2 QL for the answers to be complete)
