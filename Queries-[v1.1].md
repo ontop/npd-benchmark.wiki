@@ -54,11 +54,7 @@ The queries in this set are **q1,q2,q3,q4,q5,q7,q8**. These queries
 
 ### Query q1
 
-For each licence, return 
-
-* The licence name
-* The name of the licensee for the licence
-* The date from which the licence is valid for the licensee
+What are the licences, what is the interest applied to the respective licensees, and from when are them valid?
 
 ```
 PREFIX npdv: <http://sws.ifi.uio.no/vocab/npd-v2#>
