@@ -60,6 +60,7 @@ For each licence, return
 * The name of the licensee for the licence
 * The date from which the licence is valid for the licensee
 
+```
 PREFIX npdv: <http://sws.ifi.uio.no/vocab/npd-v2#>
 
 SELECT DISTINCT ?licenceURI ?interest ?date
@@ -71,6 +72,7 @@ WHERE {
       	npdv:licenseeForLicence ?licenceURI .   
    FILTER(?date > "1979-12-31T00:00:00"^^xsd:dateTime)	
 }
+```
 
 ## Non-classically Optimizable Queries
 
