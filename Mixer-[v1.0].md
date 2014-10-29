@@ -1,9 +1,9 @@
 # Mixer [v1.0]
 
-**Note:** _This is a small tool that we used in our evaluation of the ontop system. Currently, it is strictly ontop-oriented and therefore it is not applicable to other systems. As future work we plan to 1) transform it into a general tool able to run OBDA systems and automatically collect statistics, and 2) release the source code under the Apache Licence Version 2.0._ 
+**Note:** _This is a small tool that we used in our evaluation of the ontop system (v1.11). Currently, it is strictly ontop-oriented and therefore it is not applicable to other systems. As future work we plan to 1) transform it into a general tool able to run OBDA systems and automatically collect statistics, and 2) release the source code under the Apache Licence Version 2.0._ 
 
 **Note Update:**
-_The code for **mixer** has been [released](https://github.com/ontop/obda-mixer) under Apache Licence Version 2.0. The released mixer is substantially different from the *mixer.jar* provided in this project---and, therefore, the guide here does not apply to the new mixer, and more powerful as it both allows multi-client tests and provide a general semi-automatic framework for testing other systems different from -ontop-. We invite you to have a look at the [obda-mixer](https://github.com/ontop/obda-mixer) project. We remind that the old *mixer.jar* provided in this project is using the old version 1.11 of ontop. 
+_The code for **mixer** has been [released](https://github.com/ontop/obda-mixer) under Apache Licence Version 2.0. The released mixer is substantially different from the *mixer.jar* provided in this project---and, therefore, the guide here does not apply to the new mixer, and more powerful as it both allows multi-client tests and provide a general semi-automatic framework for testing other systems different from -ontop-. We invite you to have a look at the [obda-mixer](https://github.com/ontop/obda-mixer) project. We remind that the old *mixer.jar* provided in this project is bound to use the old version 1.11 of ontop._
 
 It performs the tests on the ONTOP system, and it collect execution statistics. 
 
