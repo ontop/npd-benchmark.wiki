@@ -80,12 +80,12 @@ PREFIX npdv: <http://sws.ifi.uio.no/vocab/npd-v2#>
 
 SELECT ?licenceURI ?company ?date
 WHERE {
-?licenceURI a npdv:ProductionLicence .
-[ ] a npdv:ProductionLicenceOperator ;
-npdv:dateOperatorValidFrom ?date ;
-npdv:licenceOperatorCompany [ npdv:name ?company ] ;
-npdv:operatorForLicence ?licenceURI .
-FILTER(?date > "1979-12-31T00:00:00"^^xsd:dateTime)
+   ?licenceURI a npdv:ProductionLicence .
+      [ ] a npdv:ProductionLicenceOperator ;
+      npdv:dateOperatorValidFrom ?date ;
+      npdv:licenceOperatorCompany [ npdv:name ?company ] ; 
+      npdv:operatorForLicence ?licenceURI .
+    FILTER(?date > "1979-12-31T00:00:00"^^xsd:dateTime)
 } ORDER BY ?licenceURI
 ```
 
@@ -99,11 +99,11 @@ PREFIX npdv: <http://sws.ifi.uio.no/vocab/npd-v2#>
 
 SELECT ?licence ?dateGranted ?dateValidTo
 WHERE {
-[ ] a npdv:ProductionLicence ;
-npdv:name ?licence ;
-npdv:dateLicenceGranted ?dateGranted ;
-npdv:dateLicenceValidTo ?dateValidTo .
-FILTER(?dateValidTo > "1979-12-31T00:00:00"^^xsd:dateTime)
+   [ ] a npdv:ProductionLicence ;
+      npdv:name ?licence ;
+      npdv:dateLicenceGranted ?dateGranted ;
+      npdv:dateLicenceValidTo ?dateValidTo .
+      FILTER(?dateValidTo > "1979-12-31T00:00:00"^^xsd:dateTime)
 } ORDER BY ?licence
 ```
 
