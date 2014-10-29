@@ -1,4 +1,4 @@
-# The Data Generator
+# The Data Generator [v1.0]
 
 The data generator creates synthetic tuples starting from an initial **source** database. The data produced by the generator will be added to a **target** copy of the initial database. Both source and target need to be specified as input of the generator, and they need to be **different** databases with **equal content** (i.e., same schema and same data).
 
