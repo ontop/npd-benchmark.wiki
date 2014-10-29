@@ -89,6 +89,24 @@ FILTER(?date > "1979-12-31T00:00:00"^^xsd:dateTime)
 } ORDER BY ?licenceURI
 ```
 
+### Query q3
+
+What are the licences whose expiration dates were after 1980? 
+
+```
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX npdv: <http://sws.ifi.uio.no/vocab/npd-v2#>
+
+SELECT ?licence ?dateGranted ?dateValidTo
+WHERE {
+[ ] a npdv:ProductionLicence ;
+npdv:name ?licence ;
+npdv:dateLicenceGranted ?dateGranted ;
+npdv:dateLicenceValidTo ?dateValidTo .
+FILTER(?dateValidTo > "1979-12-31T00:00:00"^^xsd:dateTime)
+} ORDER BY ?licence
+```
+
 ## Non-classically Optimizable Queries
 
 This set of queries contains all the queries with tree-witnesses (that is, queries which require the full reasoning in OWL 2 QL for the answers to be complete)
