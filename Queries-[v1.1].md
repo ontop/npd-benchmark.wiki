@@ -110,3 +110,21 @@ WHERE {
 ## Non-classically Optimizable Queries
 
 This set of queries contains all the queries with tree-witnesses (that is, queries which require the full reasoning in OWL 2 QL for the answers to be complete)
+
+### Query q6
+
+This is a query with tree-witnesses that asks for the wellbores, their length, and the companies that completed the drilling of the wellbore after 2008, and sampled more than 50m of cores. The tree-witnesses arise to existential axioms containing npdv:Wellbore and npdv:coreForWellbore. 
+
+```
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX npdv: <http://sws.ifi.uio.no/vocab/npd-v2#>
+
+SELECT ?licence ?dateGranted ?dateValidTo
+WHERE {
+   [ ] a npdv:ProductionLicence ;
+      npdv:name ?licence ;
+      npdv:dateLicenceGranted ?dateGranted ;
+      npdv:dateLicenceValidTo ?dateValidTo .
+      FILTER(?dateValidTo > "1979-12-31T00:00:00"^^xsd:dateTime)
+} ORDER BY ?licence
+```
