@@ -9,4 +9,4 @@ This page refers to:
 
 ## Warning
 
-A **new version** of the benchmark is out! Therefore, some content of the wiki could be outdated for the next few days.
+A **new version** of the benchmark, namely v1.7, has been released. Therefore, some content of the wiki could be outdated for the next few days.
