@@ -6,3 +6,7 @@ This page refers to:
   * This is the latest release of the benchmark
 * [NPD Benchmark v1.0](NPD Benchmark v1.0)
   * Previous release of the benchmark
+
+## Warning
+
+A **new version** of the benchmark is out! Therefore, some content of the wiki could be outdated for the next few days.
