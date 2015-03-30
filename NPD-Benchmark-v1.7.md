@@ -3,7 +3,7 @@ The NPD benchmark(v1.7) is a benchmark specifically designed for OBDA systems. A
 The benchmark is made of the following components:
 
 1. MySQL and PostegreSQL dumps for the original NPD dataset
-2. [30 Real World and Technical Queries]](Queries [v1.7])
+2. [30 Real World and Technical Queries[v1.7]](Queries [v1.7])
 3. [Ontology](Ontology)
 4. [Mappings](Mappings) files, for PostgreSQL and MySQL
 5. The [Data Generator](https://github.com/ontop/vig)
