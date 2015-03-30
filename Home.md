@@ -9,11 +9,11 @@ This page refers to:
   * Fixed inconsistencies in database dependencies (foreign keys) and ontology
   * SQL Scripts for adding-removing indexes/keys
   * Generated data adaptable to any RDBMS (CSV files)
-  * [NPD Benchmark v1.1](NPD Benchmark v1.1)
+* [NPD Benchmark v1.1](NPD Benchmark v1.1)
   * 14 -> 21 Queries 
   * Queries with Aggregates
   * Datatypes Fix
-* PostgreSQL Support
+  * PostgreSQL Support
 * [NPD Benchmark v1.0](NPD Benchmark v1.0)
 
 
