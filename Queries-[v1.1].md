@@ -19,12 +19,13 @@ The following table reports statistics for each query in the benchmark.
     **q3**  | 3  | 0 | 0 | 0| N| Y| Y |
     **q4**  | 5  | 0 | 0 | 0| N| Y| Y |
     **q5**  | 5  | 0 | 0 | 0| N| Y| Y  |  
-    **q6**  | 6  | 2 | 23 | 0| N| Y| Y |
+    **q6**  | 6  | 0 | 23 | 0| N| Y| Y |
     **q7**  | 7  | 0 | 0 | 0| N| Y| N |
     **q8**  | 3  | 0 | 0 | 0| N| Y| N |
     **q9**  | 3  | 0 | 38 | 0| N| Y| Y |
     **q10** | 2  | 0 | 0 | 0| N| Y| Y |
-    **q11** | 7  | 2 | 23 | 0| N | Y| Y|
+    **q11** | 7  | 0 | 23 | 0| N | Y| Y|
+    **q12** | 8  | 0 | 23 | 0| N | Y| Y|
     **q13** | 2  | 0 | 0 | 2| N| Y| N |
     **q14** | 2  | 0 | 0 | 2| N| Y| N  |
     **q15**  | 4  | - | 0 | 0| Y| Y| N |
@@ -48,7 +49,6 @@ The following table reports statistics for each query in the benchmark.
 
 The queries in this set are **q1,q2,q3,q4,q5,q7,q8**. These queries 
 
-* Do not contain tree witnesses.
 * Do not contain OPTIONAL.
 * Do admit an efficient (that is, a small number of SPJ queries) translation that is logically derivable without resorting to the data stored in the physical source (but by using the database dependencies explicitly specified in the database schema).
 
@@ -113,7 +113,7 @@ This set of queries contains all the queries with tree-witnesses (that is, queri
 
 ### Query q6
 
-This is a query with tree-witnesses that asks for the wellbores, their length, and the companies that completed the drilling of the wellbore after 2008, and sampled more than 50m of cores. The tree-witnesses arise to existential axioms containing npdv:Wellbore and npdv:coreForWellbore. 
+This is a query that asks for the wellbores, their length, and the companies that completed the drilling of the wellbore after 2008, and sampled more than 50m of cores. 
 
 ```
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
