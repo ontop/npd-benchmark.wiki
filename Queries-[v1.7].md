@@ -56,7 +56,7 @@ The following table reports statistics for each query in the benchmark.
 
 ## Classically Optimizable Queries
 
-The queries in this set are **q1,q2,q3,q4,q5,q7,q8**. These queries 
+The queries in this set are **q1,q2,q3,q4,q5,q7,q8,q25**. These queries 
 
 * Do not contain OPTIONAL.
 * Do admit an efficient (that is, a small number of SPJ queries) translation that is logically derivable without resorting to the data stored in the physical source (but by using the database dependencies explicitly specified in the database schema).
