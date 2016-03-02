@@ -7,7 +7,7 @@ This page refers to:
   * 8 Queries with Tree-witnesses
   * [New data generator](https://github.com/ontop/npd-benchmark/tree/master/generator) with initial support to ontology-based statistics
   * Fixed inconsistencies in database dependencies (foreign keys) and ontology
-  * SQL Scripts for adding-removing indexes/keys
+  * SQL Scripts for adding-removing indexes/keys (PostgreSQL and MySQL)
   * Generated data adaptable to any RDBMS (CSV files)
 * [NPD Benchmark v1.1](NPD Benchmark v1.1)
   * 14 -> 21 Queries 
