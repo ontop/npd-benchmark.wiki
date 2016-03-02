@@ -2,7 +2,7 @@
 
 This page refers to:
 
-* [NPD Benchmark v1.7](NPD Benchmark v1.7)
+* [NPD Benchmark v1.7](NPD Benchmark v1.7.1)
   * 21 -> 30 Queries
   * 8 Queries with Tree-witnesses
   * [New data generator](https://github.com/ontop/npd-benchmark/tree/master/generator) with initial support to ontology-based statistics
