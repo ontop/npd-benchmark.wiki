@@ -6,7 +6,7 @@ The benchmark is made of the following components:
 2. [30 Real World and Technical Queries]([Queries])
 3. [Ontology](Ontology)
 4. [Mappings](Mappings) files, for PostgreSQL and MySQL
-5. The [Data Generator](https://github.com/ontop/vig)
+5. A [Data Generator](https://github.com/ontop/vig)
 6. An extensible automatized testing platform, [Mixer](https://github.com/ontop/obda-mixer), that can be adapted in order to work with any OBDA system providing a Java OWL API
 
 ### Experimental
