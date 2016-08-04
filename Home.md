@@ -7,7 +7,7 @@ The benchmark is made of the following components:
 3. [Ontology](Ontology)
 4. [Mappings](Mappings) files, for PostgreSQL and MySQL
 5. [VIG](https://github.com/ontop/vig), a data-scaler for OBDA Benchmarks
-6. An extensible automatized testing platform, [OBDA-Mixer](https://github.com/ontop/obda-mixer), that can be adapted in order to work with any OBDA system providing a Java OWL API
+6. [OBDA-Mixer](https://github.com/ontop/obda-mixer), an extensible automatized testing platform that can be adapted in order to work with any OBDA system providing a Java OWL API
 
 ### Experimental
 
