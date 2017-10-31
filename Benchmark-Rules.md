@@ -1,4 +1,6 @@
-# Benchmark Rules (Run and Results Report)
+# Benchmark Rules 
+
+## Run Rules
 
 This document describes the rules to evaluate the performance of a set of OBDA systems 
 through the OBDA benchmark.
@@ -13,6 +15,10 @@ The data instances allowed for a specific version of the benchmark are only thos
 ### Rule 3
 
 To ensure replicability of results, tests are to be ran through the [obda-mixer](https://github.com/ontop/obda-mixer) testing platform.
+
+### Rule 4
+
+When comparing different systems, they should all be ran through the use of the same query interface. For instance, results collected while running a system through a shell interface and another through an HTML interface should not be compared.
 
 === Work in Progress ===
 
