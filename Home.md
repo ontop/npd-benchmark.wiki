@@ -1,3 +1,10 @@
+WARNING: This wiki is DEPRECATED. For documentation, please refer either to:
+
+* http://ontop.github.io/npd-benchmark/ (for master branch only)
+* `docs` folder (version-specific documentation, in Markdown format)
+
+-----
+
 The NPD benchmark is a benchmark specifically designed for OBDA systems. An OBDA system is a system that separates the user from the physical data source(s) by means of a conceptual view of the data which provides the user with a convenient vocabulary.
 
 The benchmark is made of the following components:
